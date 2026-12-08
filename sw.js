@@ -1,6 +1,6 @@
 // Généré automatiquement (scripts/build-sw.mjs).
-const CACHE = 'dreamcozy-4b9cc8ce9c';
-const ASSETS = ["./","./assets/generatorWorker-DCGKKJt0.js","./assets/index-IgslkI24.css","./assets/index-xvLLXVN0.js","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png","./manifest.webmanifest","./index.html"];
+const CACHE = 'dreamcozy-23b082716a';
+const ASSETS = ["./","./assets/generatorWorker-DCGKKJt0.js","./assets/index-c8AdHVTA.js","./assets/index-of5SDJa2.css","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png","./manifest.webmanifest","./index.html"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
